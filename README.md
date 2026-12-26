@@ -1,4 +1,4 @@
-# Splice Git
+# Splice
 
 Splice is a Git client for macOS. Review a change one hunk at a time, stage the lines you want, and explore the history behind a commit.
 
