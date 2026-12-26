@@ -1,2 +1,15 @@
-# splice
-Splice Git — a Git client for macOS. Official downloads and release notes.
+# Splice Git
+
+Splice is a Git client for macOS. Review a change one hunk at a time, stage the lines you want, and explore the history behind a commit.
+
+This repository hosts official downloads and release notes. The first release is in preparation.
+
+## Installing Splice
+
+Once a build is available, open [Releases](https://github.com/harrisjose/splice/releases) and download the DMG for macOS. Open the disk image and drag Splice into Applications. If another app named Splice is already there, keep both apps when Finder asks.
+
+Splice uses Git installed on your Mac. Coding agent integrations are optional. To set up the `splice-git` command, open **Splice → Settings → AI**.
+
+## Updates
+
+Splice checks GitHub Releases at launch. It verifies signed updates before installing them. The new version runs the next time you open the app.
